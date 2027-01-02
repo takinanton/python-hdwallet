@@ -1361,7 +1361,7 @@ This library simplifies the process of generating a new HDWallet's for:
     - SLIP10-Secp256k1
     - ``BIP32``, ``BIP44``
     - ✅
-    - ``P2PKH``, ``P2SH``
+    - ``RSK``
   * - `Rubycoin <https://github.com/rubycoinorg/rubycoin>`_
     - RBY
     - 16

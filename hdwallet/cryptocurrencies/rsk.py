@@ -7,7 +7,7 @@
 from ..slip44 import CoinTypes
 from ..eccs import SLIP10Secp256k1ECC
 from ..consts import (
-    Info, Entropies, Mnemonics, Seeds, HDs, Addresses, Networks, XPrivateKeyVersions, XPublicKeyVersions
+    Info, Entropies, Mnemonics, Seeds, HDs, Addresses, Networks, Params, XPrivateKeyVersions, XPublicKeyVersions
 )
 from .icryptocurrency import (
     ICryptocurrency, INetwork
@@ -17,8 +17,7 @@ from .icryptocurrency import (
 class Mainnet(INetwork):
 
     NAME = "mainnet"
-    PUBLIC_KEY_ADDRESS_PREFIX = 0x0
-    SCRIPT_ADDRESS_PREFIX = 0x5
+    CHAIN_ID = 30
     XPRIVATE_KEY_VERSIONS = XPrivateKeyVersions({
         "P2PKH": 0x488ade4,
         "P2SH": 0x488ade4
@@ -34,8 +33,7 @@ class Mainnet(INetwork):
 class Testnet(INetwork):
 
     NAME = "testnet"
-    PUBLIC_KEY_ADDRESS_PREFIX = 0x6f
-    SCRIPT_ADDRESS_PREFIX = 0xc4
+    CHAIN_ID = 31
     XPRIVATE_KEY_VERSIONS = XPrivateKeyVersions({
         "P2PKH": 0x4358394,
         "P2SH": 0x4358394
@@ -81,10 +79,13 @@ class RSK(ICryptocurrency):
     DEFAULT_HD = HDS.BIP44
     DEFAULT_PATH = f"m/44'/{COIN_TYPE}'/0'/0/0"
     ADDRESSES = Addresses({
-        "P2PKH", "P2SH"
+        "RSK": "RSK"
     })
-    DEFAULT_ADDRESS = ADDRESSES.P2PKH
+    DEFAULT_ADDRESS = ADDRESSES.RSK
     SEMANTICS = [
         "p2pkh", "p2sh"
     ]
     DEFAULT_SEMANTIC = "p2pkh"
+    PARAMS = Params({
+        "ADDRESS_PREFIX": "0x"
+    })

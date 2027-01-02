@@ -260,7 +260,7 @@ def dumps(**kwargs) -> None:
 
         tmp_addresses = [
             "Algorand", "Aptos", "Avalanche", "Cosmos", "EOS", "Ergo", "Ethereum", "Filecoin", "Harmony", "Icon", "Injective", "Internet-Computer", "MultiversX",
-            "Nano", "Near", "Neo", "OKT-Chain", "Polkadot", "Ripple", "Solana", "Stellar", "Sui", "Tezos", "Tron", "XinFin", "Zilliqa"
+            "Nano", "Near", "Neo", "OKT-Chain", "Polkadot", "Ripple", "RSK", "Solana", "Stellar", "Sui", "Tezos", "Tron", "XinFin", "Zilliqa"
         ]
         tmp_cryptocurrency = get_cryptocurrency(symbol=hdwallet.symbol())
         if kwargs.get("include"):

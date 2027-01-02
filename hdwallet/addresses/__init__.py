@@ -38,6 +38,7 @@ from .p2wsh import P2WSHAddress
 from .p2wsh_in_p2sh import P2WSHInP2SHAddress
 from .polkadot import PolkadotAddress
 from .ripple import RippleAddress
+from .rsk import RSKAddress
 from .solana import SolanaAddress
 from .stellar import StellarAddress
 from .sui import SuiAddress
@@ -119,6 +120,8 @@ class ADDRESSES:
     +-------------------+-----------------------------------------------------------------------+
     | Ripple            | :class:`hdwallet.addresses.ripple.RippleAddress`                      |
     +-------------------+-----------------------------------------------------------------------+
+    | RSK               | :class:`hdwallet.addresses.rsk.RSKAddress`                            |
+    +-------------------+-----------------------------------------------------------------------+
     | Solana            | :class:`hdwallet.addresses.solana.SolanaAddress`                      |
     +-------------------+-----------------------------------------------------------------------+
     | Stellar           | :class:`hdwallet.addresses.stellar.StellarAddress`                    |
@@ -168,6 +171,7 @@ class ADDRESSES:
         P2WSHInP2SHAddress.name(): P2WSHInP2SHAddress,
         PolkadotAddress.name(): PolkadotAddress,
         RippleAddress.name(): RippleAddress,
+        RSKAddress.name(): RSKAddress,
         SolanaAddress.name(): SolanaAddress,
         StellarAddress.name(): StellarAddress,
         SuiAddress.name(): SuiAddress,
